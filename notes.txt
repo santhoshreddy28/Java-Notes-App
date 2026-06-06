@@ -1,0 +1,17 @@
+===== NOTES APP =====
+
+1. Add Note
+2. View Notes
+3. Exit
+
+Enter Choice: 1
+
+Enter Note:
+Learn Java File Handling
+
+Note Saved Successfully!
+
+Enter Choice: 2
+
+===== NOTES =====
+Learn Java File Handling
